@@ -1,0 +1,38 @@
+#include <stdio.h>
+int main()
+{
+    int units, type, bill;
+    printf("Enter units consumed: ");
+    scanf("%d", &units);
+    printf("Enter connection type (1-Domestic, 2-Commercial): ");
+    scanf("%d", &type);
+    if(type == 1)
+    {
+        if(units <= 100)
+            bill = units * 3;
+        else
+            bill = units * 4;
+        printf("Domestic Electricity Bill = Rs.%d", bill);
+    }
+    else if(type == 2)
+    {
+        if(units <= 100)
+            bill = units * 5;
+        else
+            bill = units * 8;
+        printf("Commercial Electricity Bill = Rs.%d", bill);
+    }
+    else
+    {
+        printf("Invalid Connection Type");
+    }
+    return 0;
+}
+Output 1: Domestic
+Enter units consumed: 80
+Enter connection type (1-Domestic, 2-Commercial): 1
+Domestic Electricity Bill = Rs.240
+Output 2: Commercial
+Enter units consumed: 120
+Enter connection type (1-Domestic, 2-Commercial): 2
+Commercial Electricity Bill = Rs.960
