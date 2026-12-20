@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+int power(int a, int b)
+{
+    if(b == 0)
+        return 1;
+    else
+        return a * power(a, b-1);
+}
+
+int main()
+{
+    int a, b;
+    printf("Enter A and B: ");
+    scanf("%d%d", &a, &b);
+
+    printf("Power = %d", power(a, b));
+
+    return 0;
+}
+Output:Enter A and B: 2 3
+Power = 8
