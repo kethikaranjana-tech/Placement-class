@@ -1,0 +1,18 @@
+#include <stdio.h>
+int main()
+{
+    int age;
+    printf("Enter age: ");
+    scanf("%d", &age);
+    if(age < 5)
+    {
+        printf("Ticket is Free");
+    }
+    else
+    {
+        printf("Ticket is Paid");
+    }
+    return 0;
+}
+Output:Enter age: 3
+Ticket is Free
